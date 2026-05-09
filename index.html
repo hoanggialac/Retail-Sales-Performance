@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retail Sales Performance Dashboard | Portfolio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+  :root {
+    --navy:   #0F2044;
+    --blue:   #1E56A0;
+    --teal:   #0891B2;
+    --gold:   #F59E0B;
+    --green:  #059669;
+    --red:    #EF4444;
+    --white:  #FFFFFF;
+    --off:    #F8FAFC;
+    --light:  #E2E8F0;
+    --gray:   #64748B;
+    --dark:   #1E293B;
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif; background:var(--off); color:var(--dark); }
+
+  /* NAV */
+  nav { background:var(--navy); padding:0.75rem 2rem; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:100; box-shadow:0 2px 12px rgba(0,0,0,0.3); }
+  .nav-logo { color:white; font-weight:700; font-size:0.95rem; letter-spacing:2px; }
+  .nav-links a { color:#CADCFC; text-decoration:none; margin-left:1.5rem; font-size:0.82rem; letter-spacing:1px; transition:color 0.2s; }
+  .nav-links a:hover { color:var(--teal); }
+
+  /* HERO */
+  .hero { background:var(--navy); padding:4rem 2rem 3.5rem; text-align:center; position:relative; overflow:hidden; }
+  .hero::before { content:''; position:absolute; top:-80px; right:-80px; width:350px; height:350px; border-radius:50%; background:rgba(8,145,178,0.07); }
+  .hero::after  { content:''; position:absolute; bottom:-60px; left:-60px; width:250px; height:250px; border-radius:50%; background:rgba(245,158,11,0.05); }
+  .hero-badge { display:inline-block; background:rgba(8,145,178,0.15); border:1px solid var(--teal); color:var(--teal); padding:0.3rem 1rem; border-radius:999px; font-size:0.78rem; letter-spacing:2px; text-transform:uppercase; margin-bottom:1rem; }
+  .hero h1 { font-size:clamp(2rem,5vw,3.8rem); font-weight:700; color:white; letter-spacing:2px; line-height:1.1; }
+  .hero .subtitle { color:var(--teal); font-size:1rem; letter-spacing:3px; text-transform:uppercase; margin-top:0.5rem; }
+  .hero-divider { width:60px; height:3px; background:var(--gold); margin:1.5rem auto; border-radius:2px; }
+  .hero-desc { color:#CADCFC; font-size:1rem; font-style:italic; max-width:550px; margin:0 auto 2rem; }
+  .hero-pills { display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap; }
+  .pill { background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); color:#CADCFC; padding:0.35rem 1rem; border-radius:999px; font-size:0.8rem; }
+
+  /* MAIN CONTENT */
+  .container { max-width:1140px; margin:0 auto; padding:0 2rem; }
+  section { padding:4rem 0; }
+  .section-tag { display:flex; align-items:center; gap:0.5rem; color:var(--teal); font-size:0.75rem; font-weight:600; letter-spacing:3px; text-transform:uppercase; margin-bottom:0.5rem; }
+  .section-tag span { width:24px; height:2px; background:var(--teal); }
+  h2.section-title { font-size:clamp(1.5rem,3vw,2rem); color:var(--navy); font-weight:700; margin-bottom:0.4rem; }
+  .section-div { width:50px; height:3px; background:var(--teal); border-radius:2px; margin-bottom:2rem; }
+
+  /* KPI GRID */
+  .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin-bottom:3rem; }
+  .kpi-card { background:white; border-radius:12px; padding:1.5rem 1.2rem; text-align:center; box-shadow:0 2px 12px rgba(0,0,0,0.06); border-top:4px solid; }
+  .kpi-card .kpi-num { font-size:2.4rem; font-weight:700; line-height:1; font-family:'DM Mono',monospace; }
+  .kpi-card .kpi-label { font-size:0.8rem; font-weight:600; color:var(--navy); margin-top:0.4rem; text-transform:uppercase; letter-spacing:1px; }
+  .kpi-card .kpi-sub { font-size:0.72rem; color:var(--gray); margin-top:0.2rem; }
+
+  /* CHART CARDS */
+  .chart-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:1.5rem; margin-bottom:2rem; }
+  .chart-card { background:white; border-radius:12px; padding:1.5rem; box-shadow:0 2px 12px rgba(0,0,0,0.06); }
+  .chart-title { font-size:0.9rem; font-weight:700; color:var(--navy); margin-bottom:1.2rem; text-transform:uppercase; letter-spacing:1px; }
+
+  /* BAR CHART */
+  .bar-group { margin-bottom:0.9rem; }
+  .bar-label { display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.3rem; }
+  .bar-label .name { color:var(--dark); font-weight:500; }
+  .bar-label .val  { color:var(--gray); font-family:'DM Mono',monospace; font-size:0.78rem; }
+  .bar-track { background:var(--light); border-radius:999px; height:10px; overflow:hidden; }
+  .bar-fill  { height:100%; border-radius:999px; transition:width 1.2s cubic-bezier(0.4,0,0.2,1); }
+
+  /* INSIGHT CARDS */
+  .insight-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.2rem; }
+  .insight-card { background:#162035; border-radius:12px; padding:1.4rem; border-left:4px solid; }
+  .insight-card .i-icon { font-size:1.4rem; margin-bottom:0.6rem; }
+  .insight-card .i-title { color:white; font-size:0.92rem; font-weight:700; margin-bottom:0.3rem; }
+  .insight-card .i-stat { font-size:1rem; font-weight:700; margin-bottom:0.5rem; font-family:'DM Mono',monospace; }
+  .insight-card .i-desc { color:#CADCFC; font-size:0.83rem; line-height:1.6; }
+
+  /* REC CARDS */
+  .rec-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.2rem; }
+  .rec-card { background:white; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.06); overflow:hidden; }
+  .rec-top { padding:1rem 1.2rem; display:flex; align-items:center; gap:0.8rem; }
+  .rec-num { width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:0.82rem; flex-shrink:0; }
+  .rec-card h3 { font-size:0.9rem; font-weight:700; color:var(--navy); }
+  .rec-basis { font-size:0.75rem; font-style:italic; font-weight:600; padding:0 1.2rem 0.4rem; }
+  .rec-body { padding:0 1.2rem 1.2rem; font-size:0.83rem; color:var(--dark); line-height:1.6; }
+
+  /* DARK SECTION */
+  .dark-bg { background:var(--navy); }
+  .dark-bg h2.section-title { color:white; }
+  .dark-bg .section-div { background:var(--gold); }
+  .dark-bg .section-tag { color:var(--teal); }
+
+  /* TABLE */
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:0.85rem; }
+  thead th { background:var(--navy); color:white; padding:0.7rem 1rem; text-align:left; font-size:0.76rem; letter-spacing:1px; text-transform:uppercase; }
+  tbody tr:nth-child(even) { background:var(--off); }
+  tbody td { padding:0.65rem 1rem; border-bottom:1px solid var(--light); }
+  .positive { color:var(--green); font-weight:600; }
+  .negative { color:var(--red); font-weight:600; }
+
+  footer { background:var(--navy); color:#CADCFC; text-align:center; padding:2.5rem 1rem; font-size:0.82rem; }
+  footer strong { color:var(--teal); }
+
+  @media(max-width:680px) { .nav-links { display:none; } .hero h1 { font-size:2rem; } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">🛒 RETAIL ANALYTICS</div>
+  <div class="nav-links">
+    <a href="#overview">Overview</a>
+    <a href="#category">Category</a>
+    <a href="#insights">Insights</a>
+    <a href="#recommendations">Recommendations</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">Portfolio Project · BI Analyst</div>
+  <h1>Retail Sales Performance</h1>
+  <p class="subtitle">Dashboard Analysis</p>
+  <div class="hero-divider"></div>
+  <p class="hero-desc">Which products, regions, and segments drive profit — and where are we losing money?</p>
+  <div class="hero-pills">
+    <span class="pill">9,994 Orders Analyzed</span>
+    <span class="pill">$2.3M Total Sales</span>
+    <span class="pill">4 Regions · 3 Categories</span>
+    <span class="pill">Python · SQL · Power BI · Excel</span>
+  </div>
+</div>
+
+<!-- SECTION 1: OVERVIEW -->
+<section id="overview">
+<div class="container">
+  <div class="section-tag"><span></span> 01 <span></span></div>
+  <h2 class="section-title">Business Overview</h2>
+  <div class="section-div"></div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card" style="border-top-color:var(--navy);">
+      <div class="kpi-num" style="color:var(--navy);">$2.3M</div>
+      <div class="kpi-label">Total Sales</div>
+      <div class="kpi-sub">Across all categories & regions</div>
+    </div>
+    <div class="kpi-card" style="border-top-color:var(--green);">
+      <div class="kpi-num" style="color:var(--green);">$286K</div>
+      <div class="kpi-label">Total Profit</div>
+      <div class="kpi-sub">12.47% overall margin</div>
+    </div>
+    <div class="kpi-card" style="border-top-color:var(--blue);">
+      <div class="kpi-num" style="color:var(--blue);">9,994</div>
+      <div class="kpi-label">Total Orders</div>
+      <div class="kpi-sub">3 segments · 4 regions</div>
+    </div>
+    <div class="kpi-card" style="border-top-color:var(--red);">
+      <div class="kpi-num" style="color:var(--red);">19.4%</div>
+      <div class="kpi-label">Loss-Making Orders</div>
+      <div class="kpi-sub">1,936 orders generate negative profit</div>
+    </div>
+    <div class="kpi-card" style="border-top-color:var(--teal);">
+      <div class="kpi-num" style="color:var(--teal);">17.4%</div>
+      <div class="kpi-label">Best Margin</div>
+      <div class="kpi-sub">Technology category</div>
+    </div>
+  </div>
+
+  <!-- Bar charts row -->
+  <div class="chart-grid">
+    <div class="chart-card">
+      <div class="chart-title">Profit by Category</div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">Technology</span><span class="val">$145,455</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--blue);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">Office Supplies</span><span class="val">$122,491</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:84%;background:var(--teal);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">Furniture</span><span class="val">$18,451</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:13%;background:var(--gold);"></div></div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-title">Profit by Region</div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">West</span><span class="val">$108,418</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--blue);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">East</span><span class="val">$91,523</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:84%;background:var(--teal);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">South</span><span class="val">$46,749</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:43%;background:var(--gold);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">Central</span><span class="val">$39,706</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:37%;background:#9333EA;"></div></div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-title">Discount Impact on Profit</div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">0% discount</span><span class="val" style="color:var(--green);">+$66.90 avg</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--green);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">11–20%</span><span class="val" style="color:var(--green);">+$24.74 avg</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:37%;background:var(--teal);"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">21–30%</span><span class="val" style="color:var(--red);">-$45.68 avg</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:68%;background:var(--red);opacity:0.6;"></div></div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-label"><span class="name">31–50%</span><span class="val" style="color:var(--red);">-$156.28 avg</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--red);"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 2: CATEGORY (dark) -->
+<div class="dark-bg">
+<section id="category">
+<div class="container">
+  <div class="section-tag"><span></span> 02 <span></span></div>
+  <h2 class="section-title">Sub-Category Performance</h2>
+  <div class="section-div"></div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Sub-Category</th><th>Category</th><th>Total Sales</th><th>Total Profit</th><th>Margin %</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Copiers</strong></td><td>Technology</td><td>$149,528</td><td class="positive">$55,618</td><td class="positive">37.2%</td><td>🟢 Top Performer</td></tr>
+        <tr><td><strong>Phones</strong></td><td>Technology</td><td>$330,007</td><td class="positive">$44,516</td><td class="positive">13.5%</td><td>🟢 Strong</td></tr>
+        <tr><td><strong>Accessories</strong></td><td>Technology</td><td>$167,380</td><td class="positive">$41,937</td><td class="positive">25.1%</td><td>🟢 Strong</td></tr>
+        <tr><td><strong>Paper</strong></td><td>Office Supplies</td><td>$78,479</td><td class="positive">$34,054</td><td class="positive">43.4%</td><td>🟢 High Margin</td></tr>
+        <tr><td><strong>Binders</strong></td><td>Office Supplies</td><td>$203,413</td><td class="positive">$30,222</td><td class="positive">14.9%</td><td>🟢 Strong</td></tr>
+        <tr><td><strong>Chairs</strong></td><td>Furniture</td><td>$328,449</td><td class="positive">$26,590</td><td class="positive">8.1%</td><td>🟡 Moderate</td></tr>
+        <tr><td><strong>Machines</strong></td><td>Technology</td><td>$189,239</td><td class="positive">$3,385</td><td style="color:var(--gold);font-weight:600;">1.8%</td><td>🟡 Watch</td></tr>
+        <tr><td><strong>Supplies</strong></td><td>Office Supplies</td><td>$46,674</td><td class="negative">-$1,189</td><td class="negative">-2.5%</td><td>🔴 Loss</td></tr>
+        <tr><td><strong>Bookcases</strong></td><td>Furniture</td><td>$114,880</td><td class="negative">-$3,473</td><td class="negative">-3.0%</td><td>🔴 Loss</td></tr>
+        <tr><td><strong>Tables</strong></td><td>Furniture</td><td>$206,966</td><td class="negative">-$17,725</td><td class="negative">-8.6%</td><td>🔴 Critical Loss</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- SECTION 3: INSIGHTS -->
+<section id="insights">
+<div class="container">
+  <div class="section-tag"><span></span> 03 <span></span></div>
+  <h2 class="section-title">Key Insights</h2>
+  <div class="section-div"></div>
+
+  <div class="insight-grid">
+    <div class="insight-card" style="border-left-color:var(--blue);">
+      <div class="i-icon">📦</div>
+      <div class="i-title">Technology Dominates</div>
+      <div class="i-stat" style="color:var(--teal);">$145K profit · 17.4% margin</div>
+      <div class="i-desc">Technology generates the highest profit and margin of all categories. Copiers alone deliver 37.2% margin — the single best sub-category in the entire store.</div>
+    </div>
+    <div class="insight-card" style="border-left-color:var(--red);">
+      <div class="i-icon">🪑</div>
+      <div class="i-title">Tables Are a Problem</div>
+      <div class="i-stat" style="color:var(--red);">-$17,725 loss</div>
+      <div class="i-desc">Tables sub-category generates $207K in sales but loses $17K in profit — a -8.6% margin. Heavy discounting is the likely culprit.</div>
+    </div>
+    <div class="insight-card" style="border-left-color:var(--gold);">
+      <div class="i-icon">💸</div>
+      <div class="i-title">Discounts Kill Profit</div>
+      <div class="i-stat" style="color:var(--gold);">corr: -0.219</div>
+      <div class="i-desc">Orders with 31%+ discounts average a loss of $156 each. No-discount orders average +$67 profit. The relationship is clear and actionable.</div>
+    </div>
+    <div class="insight-card" style="border-left-color:#059669;">
+      <div class="i-icon">🗺️</div>
+      <div class="i-title">West Leads, Central Lags</div>
+      <div class="i-stat" style="color:#059669;">$108K vs $39K profit</div>
+      <div class="i-desc">West region generates nearly 3× more profit than Central, despite Central having more orders than South. A pricing or cost issue likely exists in Central.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 4: RECOMMENDATIONS (dark) -->
+<div class="dark-bg">
+<section id="recommendations">
+<div class="container">
+  <div class="section-tag"><span></span> 04 <span></span></div>
+  <h2 class="section-title">Business Recommendations</h2>
+  <p style="color:#CADCFC; margin-bottom:0.5rem;">4 Actions to Improve Profitability</p>
+  <div class="section-div"></div>
+
+  <div class="rec-grid">
+    <div class="rec-card">
+      <div class="rec-top" style="background:#EFF6FF;">
+        <div class="rec-num" style="background:var(--blue);">01</div>
+        <h3>Cap Discounts at 20%</h3>
+      </div>
+      <div class="rec-basis" style="color:var(--blue);">Based on: 31%+ discounts = avg -$156/order</div>
+      <div class="rec-body">Implement a discount approval policy for anything above 20%. Require manager sign-off. This alone could recover hundreds of thousands in lost margin annually.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-top" style="background:#FFF1F2;">
+        <div class="rec-num" style="background:var(--red);">02</div>
+        <h3>Review Furniture Strategy</h3>
+      </div>
+      <div class="rec-basis" style="color:var(--red);">Based on: Tables losing -$17,725</div>
+      <div class="rec-body">Reprice Tables to achieve at least breakeven margin. If pricing can't improve, consider discontinuing the sub-category. Bookcases also need review at -3.0% margin.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-top" style="background:#F0FDF4;">
+        <div class="rec-num" style="background:var(--green);">03</div>
+        <h3>Double Down on Technology</h3>
+      </div>
+      <div class="rec-basis" style="color:var(--green);">Based on: 17.4% margin, $145K profit</div>
+      <div class="rec-body">Technology is the star. Expand the Copiers and Accessories product range, increase marketing budget for this category, and avoid heavy discounting here.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-top" style="background:#FAF5FF;">
+        <div class="rec-num" style="background:#9333EA;">04</div>
+        <h3>Fix the Central Region</h3>
+      </div>
+      <div class="rec-basis" style="color:#9333EA;">Based on: $39K profit vs West's $108K</div>
+      <div class="rec-body">Central has the 2nd most orders but the lowest profit. Conduct a deep dive into pricing practices, shipping costs, and discount rates in Central to identify root causes.</div>
+    </div>
+  </div>
+</div>
+</section>
+</div>
+
+<footer>
+  <div style="font-size:1.5rem;margin-bottom:0.5rem;">🛒</div>
+  <p><strong>Retail Sales Performance Analysis</strong> · Sample Superstore Dataset</p>
+  <p style="margin-top:0.4rem;">Portfolio Project · Business / Data / BI Analyst · Python · SQL · Power BI · Excel</p>
+  <p style="margin-top:1rem;font-size:0.75rem;color:#4A5568;">Made by Gia Lac Hoang · <a href="https://github.com/hoanggialac" style="color:var(--teal);">github.com/hoanggialac</a></p>
+</footer>
+
+</body>
+</html>

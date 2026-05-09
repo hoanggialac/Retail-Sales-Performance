@@ -1,0 +1,426 @@
+Category,Sub-Category,Region,Segment,discount_bin,total_sales,total_profit,total_orders,avg_margin
+Furniture,Bookcases,Central,Consumer,0%,1720.68,226.03,4,13.0
+Furniture,Bookcases,Central,Consumer,21-30%,2957.09,-387.95,7,-14.29
+Furniture,Bookcases,Central,Consumer,31-50%,8283.08,-1335.21,13,-15.27
+Furniture,Bookcases,Central,Corporate,0%,2518.04,576.33,6,19.67
+Furniture,Bookcases,Central,Corporate,21-30%,966.55,-132.02,2,-12.14
+Furniture,Bookcases,Central,Corporate,31-50%,4904.91,-827.02,10,-19.41
+Furniture,Bookcases,Central,Home Office,0%,1142.3,146.74,3,17.0
+Furniture,Bookcases,Central,Home Office,21-30%,359.06,-35.91,1,-10.0
+Furniture,Bookcases,Central,Home Office,31-50%,1305.46,-228.91,4,-19.48
+Furniture,Bookcases,East,Consumer,0%,4350.59,551.63,7,15.57
+Furniture,Bookcases,East,Consumer,11-20%,18189.1,-19.39,23,-1.52
+Furniture,Bookcases,East,Consumer,31-50%,4767.44,-2724.3,9,-58.67
+Furniture,Bookcases,East,Corporate,0%,8394.3,2000.24,9,24.11
+Furniture,Bookcases,East,Corporate,11-20%,2673.03,236.07,5,5.25
+Furniture,Bookcases,East,Corporate,31-50%,2101.6,-1271.34,7,-62.57
+Furniture,Bookcases,East,Home Office,0%,988.84,185.44,4,17.5
+Furniture,Bookcases,East,Home Office,11-20%,1915.01,134.2,4,4.38
+Furniture,Bookcases,East,Home Office,31-50%,439.42,-260.17,2,-58.0
+Furniture,Bookcases,South,Consumer,0%,6230.13,1427.0,11,21.64
+Furniture,Bookcases,South,Consumer,11-20%,2486.43,-206.98,8,-6.41
+Furniture,Bookcases,South,Corporate,0%,302.94,75.74,1,25.0
+Furniture,Bookcases,South,Corporate,11-20%,850.86,-7.37,4,-0.94
+Furniture,Bookcases,South,Home Office,0%,301.94,57.13,2,14.5
+Furniture,Bookcases,South,Home Office,11-20%,727.06,-6.02,2,-0.62
+Furniture,Bookcases,West,Consumer,0%,3076.58,432.3,9,20.56
+Furniture,Bookcases,West,Consumer,11-20%,14728.02,456.59,29,1.01
+Furniture,Bookcases,West,Consumer,51%+,1843.58,-2855.36,11,-162.73
+Furniture,Bookcases,West,Corporate,0%,2660.78,337.47,2,12.5
+Furniture,Bookcases,West,Corporate,11-20%,8017.11,689.95,14,6.56
+Furniture,Bookcases,West,Corporate,51%+,615.8,-1039.58,4,-176.67
+Furniture,Bookcases,West,Home Office,0%,248.86,59.67,2,23.5
+Furniture,Bookcases,West,Home Office,11-20%,4813.4,272.45,9,6.27
+Furniture,Chairs,Central,Consumer,0%,20592.63,4861.3,27,21.11
+Furniture,Chairs,Central,Consumer,21-30%,22340.74,-1940.4,54,-11.14
+Furniture,Chairs,Central,Corporate,0%,17414.19,4185.59,20,22.55
+Furniture,Chairs,Central,Corporate,21-30%,10575.36,-978.7,25,-11.49
+Furniture,Chairs,Central,Home Office,0%,6088.2,1640.18,8,25.75
+Furniture,Chairs,Central,Home Office,21-30%,8219.52,-1175.24,20,-13.5
+Furniture,Chairs,East,Consumer,0%,10380.81,2387.47,14,22.07
+Furniture,Chairs,East,Consumer,1-10%,28916.04,4259.68,44,13.16
+Furniture,Chairs,East,Consumer,21-30%,20348.29,-1729.75,36,-10.71
+Furniture,Chairs,East,Corporate,0%,7134.76,1639.47,12,21.17
+Furniture,Chairs,East,Corporate,1-10%,10803.07,1674.85,19,13.33
+Furniture,Chairs,East,Corporate,21-30%,5567.4,-593.74,15,-11.9
+Furniture,Chairs,East,Home Office,0%,3240.99,862.59,7,25.0
+Furniture,Chairs,East,Home Office,1-10%,6915.14,1176.48,13,12.91
+Furniture,Chairs,East,Home Office,21-30%,2954.19,-319.28,8,-14.29
+Furniture,Chairs,South,Consumer,0%,16368.93,3796.46,30,23.93
+Furniture,Chairs,South,Consumer,11-20%,10435.3,220.57,23,2.61
+Furniture,Chairs,South,Corporate,0%,5104.88,1265.33,9,24.11
+Furniture,Chairs,South,Corporate,11-20%,6261.99,-81.38,17,-1.18
+Furniture,Chairs,South,Home Office,0%,4735.34,1294.71,6,26.17
+Furniture,Chairs,South,Home Office,11-20%,2270.01,116.39,3,1.25
+Furniture,Chairs,West,Consumer,11-20%,43480.01,1380.0,101,1.53
+Furniture,Chairs,West,Corporate,11-20%,36279.22,1233.23,71,2.83
+Furniture,Chairs,West,Home Office,11-20%,22022.1,1414.35,35,2.54
+Furniture,Furnishings,Central,Consumer,0%,6180.37,1405.29,34,28.79
+Furniture,Furnishings,Central,Consumer,51%+,3319.62,-2859.35,74,-68.82
+Furniture,Furnishings,Central,Corporate,0%,1237.28,374.95,19,36.05
+Furniture,Furnishings,Central,Corporate,51%+,1906.68,-1584.31,39,-61.41
+Furniture,Furnishings,Central,Home Office,0%,1192.02,258.19,14,33.64
+Furniture,Furnishings,Central,Home Office,51%+,1418.4,-1501.0,25,-80.9
+Furniture,Furnishings,East,Consumer,0%,7934.66,2425.2,79,33.87
+Furniture,Furnishings,East,Consumer,11-20%,5242.41,595.94,58,15.67
+Furniture,Furnishings,East,Corporate,0%,6996.55,1916.21,69,32.54
+Furniture,Furnishings,East,Corporate,11-20%,2986.78,40.02,30,12.42
+Furniture,Furnishings,East,Home Office,0%,2703.73,740.37,25,32.04
+Furniture,Furnishings,East,Home Office,11-20%,3207.26,163.67,22,17.27
+Furniture,Furnishings,South,Consumer,0%,6985.87,1588.53,39,30.74
+Furniture,Furnishings,South,Consumer,11-20%,3884.7,368.66,42,16.16
+Furniture,Furnishings,South,Corporate,0%,2013.8,634.44,19,32.63
+Furniture,Furnishings,South,Corporate,11-20%,2490.88,453.49,35,18.21
+Furniture,Furnishings,South,Home Office,0%,1070.47,364.23,19,35.68
+Furniture,Furnishings,South,Home Office,11-20%,860.96,33.34,11,13.07
+Furniture,Furnishings,West,Consumer,0%,14496.71,4269.85,144,32.88
+Furniture,Furnishings,West,Consumer,11-20%,1575.7,125.3,24,20.83
+Furniture,Furnishings,West,Corporate,0%,4679.64,1362.13,62,32.68
+Furniture,Furnishings,West,Corporate,11-20%,2689.66,311.27,15,14.75
+Furniture,Furnishings,West,Home Office,0%,5958.7,1508.57,48,31.5
+Furniture,Furnishings,West,Home Office,11-20%,672.31,64.14,11,14.43
+Furniture,Tables,Central,Consumer,0%,4507.2,747.01,7,17.86
+Furniture,Tables,Central,Consumer,21-30%,11882.54,-1741.56,22,-14.87
+Furniture,Tables,Central,Consumer,31-50%,4445.27,-2969.61,13,-66.15
+Furniture,Tables,Central,Corporate,0%,9128.73,1510.88,7,17.57
+Furniture,Tables,Central,Corporate,21-30%,2714.77,-330.43,7,-14.29
+Furniture,Tables,Central,Corporate,31-50%,719.1,-473.27,2,-65.0
+Furniture,Tables,Central,Home Office,0%,3207.71,708.89,7,22.29
+Furniture,Tables,Central,Home Office,21-30%,1163.36,-144.69,4,-11.78
+Furniture,Tables,Central,Home Office,31-50%,1386.31,-866.87,3,-62.67
+Furniture,Tables,East,Consumer,21-30%,4264.3,-519.29,12,-11.43
+Furniture,Tables,East,Consumer,31-50%,9818.17,-3189.07,21,-33.89
+Furniture,Tables,East,Corporate,21-30%,3131.38,-508.39,6,-12.62
+Furniture,Tables,East,Corporate,31-50%,14420.18,-4791.27,26,-32.76
+Furniture,Tables,East,Home Office,21-30%,2025.81,-157.97,3,-6.67
+Furniture,Tables,East,Home Office,31-50%,5479.97,-1859.4,12,-34.72
+Furniture,Tables,South,Consumer,0%,12453.61,2173.23,14,19.0
+Furniture,Tables,South,Consumer,31-50%,11955.23,-4750.73,13,-40.57
+Furniture,Tables,South,Corporate,0%,6517.2,1312.63,6,19.33
+Furniture,Tables,South,Corporate,31-50%,6102.48,-2700.86,10,-40.56
+Furniture,Tables,South,Home Office,0%,3564.32,731.85,4,19.0
+Furniture,Tables,South,Home Office,31-50%,3323.35,-1389.19,4,-37.58
+Furniture,Tables,West,Consumer,0%,13374.52,2504.71,12,20.75
+Furniture,Tables,West,Consumer,11-20%,24179.82,-121.05,36,-0.52
+Furniture,Tables,West,Consumer,31-50%,3053.15,-1861.69,9,-63.78
+Furniture,Tables,West,Corporate,0%,10579.83,2017.2,9,18.67
+Furniture,Tables,West,Corporate,11-20%,16088.06,-68.13,28,-0.54
+Furniture,Tables,West,Corporate,31-50%,1470.0,-874.88,5,-62.0
+Furniture,Tables,West,Home Office,0%,8245.64,1569.89,6,19.5
+Furniture,Tables,West,Home Office,11-20%,5162.36,-114.38,7,-0.89
+Furniture,Tables,West,Home Office,31-50%,2601.18,-1569.08,4,-59.0
+Office Supplies,Appliances,Central,Consumer,0%,5659.38,1636.09,20,30.8
+Office Supplies,Appliances,Central,Consumer,1-10%,1883.51,421.82,6,26.11
+Office Supplies,Appliances,Central,Consumer,51%+,2275.83,-5833.52,40,-253.25
+Office Supplies,Appliances,Central,Corporate,0%,3270.49,1043.85,9,29.56
+Office Supplies,Appliances,Central,Corporate,1-10%,1235.87,339.83,7,24.13
+Office Supplies,Appliances,Central,Corporate,51%+,718.4,-1842.91,20,-255.25
+Office Supplies,Appliances,Central,Home Office,0%,6945.48,2225.0,11,29.27
+Office Supplies,Appliances,Central,Home Office,1-10%,1204.77,324.43,3,24.44
+Office Supplies,Appliances,Central,Home Office,51%+,388.31,-953.21,7,-248.57
+Office Supplies,Appliances,East,Consumer,0%,14367.06,4315.37,41,30.32
+Office Supplies,Appliances,East,Consumer,11-20%,5022.7,693.39,25,12.4
+Office Supplies,Appliances,East,Corporate,0%,8256.04,2301.88,28,28.57
+Office Supplies,Appliances,East,Corporate,11-20%,2725.22,305.41,15,11.75
+Office Supplies,Appliances,East,Home Office,0%,2094.55,593.69,11,27.64
+Office Supplies,Appliances,East,Home Office,11-20%,1722.9,181.68,6,10.83
+Office Supplies,Appliances,South,Consumer,0%,3085.09,870.11,20,29.0
+Office Supplies,Appliances,South,Consumer,11-20%,5202.26,585.15,26,11.25
+Office Supplies,Appliances,South,Corporate,0%,6640.1,2160.82,14,30.14
+Office Supplies,Appliances,South,Corporate,11-20%,3483.54,383.0,16,11.48
+Office Supplies,Appliances,South,Home Office,0%,189.16,54.41,2,30.5
+Office Supplies,Appliances,South,Home Office,11-20%,925.18,70.45,3,8.33
+Office Supplies,Appliances,West,Consumer,0%,14031.47,4161.55,59,29.42
+Office Supplies,Appliances,West,Consumer,11-20%,1292.28,131.96,7,10.36
+Office Supplies,Appliances,West,Corporate,0%,9450.52,2653.06,37,29.38
+Office Supplies,Appliances,West,Corporate,11-20%,808.5,84.96,9,11.81
+Office Supplies,Appliances,West,Home Office,0%,4076.85,1167.9,19,28.89
+Office Supplies,Appliances,West,Home Office,11-20%,576.71,61.84,5,9.75
+Office Supplies,Art,Central,Consumer,0%,1039.4,323.77,30,33.47
+Office Supplies,Art,Central,Consumer,11-20%,2232.95,281.79,64,15.14
+Office Supplies,Art,Central,Corporate,0%,967.11,279.5,21,30.81
+Office Supplies,Art,Central,Corporate,11-20%,511.63,64.47,23,15.27
+Office Supplies,Art,Central,Home Office,0%,459.27,136.58,17,30.41
+Office Supplies,Art,Central,Home Office,11-20%,554.98,109.05,21,17.02
+Office Supplies,Art,East,Consumer,0%,2756.75,842.3,76,32.41
+Office Supplies,Art,East,Consumer,11-20%,1090.45,146.76,41,13.63
+Office Supplies,Art,East,Corporate,0%,1716.21,505.29,46,31.67
+Office Supplies,Art,East,Corporate,11-20%,562.19,60.88,26,14.66
+Office Supplies,Art,East,Home Office,0%,1020.54,311.36,27,34.3
+Office Supplies,Art,East,Home Office,11-20%,339.62,33.35,12,13.75
+Office Supplies,Art,South,Consumer,0%,1920.06,543.16,41,29.85
+Office Supplies,Art,South,Consumer,11-20%,734.7,105.29,40,15.59
+Office Supplies,Art,South,Corporate,0%,621.58,186.66,19,30.47
+Office Supplies,Art,South,Corporate,11-20%,710.82,77.59,21,13.81
+Office Supplies,Art,South,Home Office,0%,363.19,109.19,10,30.4
+Office Supplies,Art,South,Home Office,11-20%,305.27,36.69,11,12.84
+Office Supplies,Art,West,Consumer,0%,3803.72,1134.81,112,30.66
+Office Supplies,Art,West,Consumer,11-20%,673.9,76.41,24,12.71
+Office Supplies,Art,West,Corporate,0%,2259.42,690.09,54,31.19
+Office Supplies,Art,West,Corporate,11-20%,1241.48,140.17,8,18.59
+Office Supplies,Art,West,Home Office,0%,1087.39,317.88,45,31.16
+Office Supplies,Art,West,Home Office,11-20%,146.15,14.74,7,14.11
+Office Supplies,Binders,Central,Consumer,0%,31542.29,15239.44,66,47.59
+Office Supplies,Binders,Central,Consumer,51%+,8151.29,-13407.12,127,-163.27
+Office Supplies,Binders,Central,Corporate,0%,4698.22,2159.64,37,47.49
+Office Supplies,Binders,Central,Corporate,51%+,4181.32,-6580.06,67,-160.97
+Office Supplies,Binders,Central,Home Office,0%,7101.55,3466.68,30,47.43
+Office Supplies,Binders,Central,Home Office,51%+,1248.62,-1922.21,39,-160.38
+Office Supplies,Binders,East,Consumer,0%,7018.12,3375.15,42,47.33
+Office Supplies,Binders,East,Consumer,11-20%,19793.19,6874.66,108,34.53
+Office Supplies,Binders,East,Consumer,51%+,4811.3,-3509.14,88,-75.34
+Office Supplies,Binders,East,Corporate,0%,3417.52,1619.71,28,47.68
+Office Supplies,Binders,East,Corporate,11-20%,7089.99,2393.63,49,34.23
+Office Supplies,Binders,East,Corporate,51%+,1540.87,-1180.34,53,-75.03
+Office Supplies,Binders,East,Home Office,0%,2422.3,1148.69,20,47.8
+Office Supplies,Binders,East,Home Office,11-20%,5573.73,1827.73,22,33.98
+Office Supplies,Binders,East,Home Office,51%+,1830.98,-1282.16,30,-74.44
+Office Supplies,Binders,South,Consumer,0%,12360.81,6019.8,51,47.61
+Office Supplies,Binders,South,Consumer,51%+,6256.89,-4435.88,60,-74.61
+Office Supplies,Binders,South,Corporate,0%,9292.92,4394.25,39,47.77
+Office Supplies,Binders,South,Corporate,51%+,2534.71,-1898.05,48,-73.96
+Office Supplies,Binders,South,Home Office,0%,3975.75,1891.09,24,47.04
+Office Supplies,Binders,South,Home Office,51%+,2609.26,-2070.55,24,-74.03
+Office Supplies,Binders,West,Consumer,11-20%,26650.82,8982.55,198,34.26
+Office Supplies,Binders,West,Consumer,51%+,1576.3,-1143.87,40,-72.83
+Office Supplies,Binders,West,Corporate,11-20%,17749.41,6290.58,131,34.32
+Office Supplies,Binders,West,Corporate,51%+,1055.35,-822.03,21,-74.76
+Office Supplies,Binders,West,Home Office,11-20%,8585.5,3048.66,65,34.42
+Office Supplies,Binders,West,Home Office,51%+,343.74,-259.08,16,-74.17
+Office Supplies,Envelopes,Central,Consumer,0%,875.25,405.83,11,47.09
+Office Supplies,Envelopes,Central,Consumer,11-20%,1490.2,506.83,18,34.65
+Office Supplies,Envelopes,Central,Corporate,0%,590.46,267.51,4,45.75
+Office Supplies,Envelopes,Central,Corporate,11-20%,645.45,216.16,11,34.43
+Office Supplies,Envelopes,Central,Home Office,0%,256.41,123.49,6,48.0
+Office Supplies,Envelopes,Central,Home Office,11-20%,779.1,257.72,9,33.89
+Office Supplies,Envelopes,East,Consumer,0%,1406.93,645.95,24,46.71
+Office Supplies,Envelopes,East,Consumer,11-20%,688.59,235.93,15,34.5
+Office Supplies,Envelopes,East,Corporate,0%,891.05,424.43,15,47.87
+Office Supplies,Envelopes,East,Corporate,11-20%,688.22,239.15,10,35.0
+Office Supplies,Envelopes,East,Home Office,0%,281.83,130.32,5,47.0
+Office Supplies,Envelopes,East,Home Office,11-20%,419.26,136.63,5,34.0
+Office Supplies,Envelopes,South,Consumer,0%,782.87,365.25,13,47.23
+Office Supplies,Envelopes,South,Consumer,11-20%,408.69,138.18,13,34.42
+Office Supplies,Envelopes,South,Corporate,0%,1072.32,511.45,15,48.13
+Office Supplies,Envelopes,South,Corporate,11-20%,398.58,131.93,6,33.96
+Office Supplies,Envelopes,South,Home Office,0%,670.87,314.24,6,46.83
+Office Supplies,Envelopes,South,Home Office,11-20%,12.22,4.43,1,36.25
+Office Supplies,Envelopes,West,Consumer,0%,1825.52,863.07,25,47.6
+Office Supplies,Envelopes,West,Consumer,11-20%,293.1,103.37,10,35.62
+Office Supplies,Envelopes,West,Corporate,0%,1635.04,772.79,21,48.0
+Office Supplies,Envelopes,West,Corporate,11-20%,21.55,7.81,2,36.25
+Office Supplies,Envelopes,West,Home Office,0%,317.9,152.66,7,48.0
+Office Supplies,Envelopes,West,Home Office,11-20%,24.99,9.06,2,36.25
+Office Supplies,Fasteners,Central,Consumer,0%,167.92,65.68,9,35.22
+Office Supplies,Fasteners,Central,Consumer,11-20%,254.51,62.46,21,23.99
+Office Supplies,Fasteners,Central,Corporate,0%,60.75,26.72,5,38.4
+Office Supplies,Fasteners,Central,Corporate,11-20%,171.36,51.83,13,26.63
+Office Supplies,Fasteners,Central,Home Office,0%,75.56,19.48,4,21.25
+Office Supplies,Fasteners,Central,Home Office,11-20%,47.93,10.43,3,22.08
+Office Supplies,Fasteners,East,Consumer,0%,287.09,114.32,20,39.3
+Office Supplies,Fasteners,East,Consumer,11-20%,136.61,34.86,9,17.78
+Office Supplies,Fasteners,East,Corporate,0%,129.5,41.81,9,34.44
+Office Supplies,Fasteners,East,Corporate,11-20%,156.59,34.66,12,19.27
+Office Supplies,Fasteners,East,Home Office,0%,43.52,17.42,4,37.0
+Office Supplies,Fasteners,East,Home Office,11-20%,66.41,20.93,7,25.54
+Office Supplies,Fasteners,South,Consumer,0%,175.76,79.03,9,40.67
+Office Supplies,Fasteners,South,Consumer,11-20%,100.66,35.24,4,35.31
+Office Supplies,Fasteners,South,Corporate,0%,24.01,9.78,2,41.0
+Office Supplies,Fasteners,South,Corporate,11-20%,56.62,17.79,5,27.75
+Office Supplies,Fasteners,South,Home Office,0%,101.29,17.64,6,20.0
+Office Supplies,Fasteners,South,Home Office,11-20%,44.98,14.23,3,32.08
+Office Supplies,Fasteners,West,Consumer,0%,538.02,183.19,38,35.16
+Office Supplies,Fasteners,West,Consumer,11-20%,20.38,2.01,4,2.5
+Office Supplies,Fasteners,West,Corporate,0%,100.15,42.5,7,40.57
+Office Supplies,Fasteners,West,Corporate,11-20%,84.3,26.8,6,31.67
+Office Supplies,Fasteners,West,Home Office,0%,119.27,34.62,15,29.73
+Office Supplies,Fasteners,West,Home Office,11-20%,61.1,-13.95,2,-21.25
+Office Supplies,Labels,Central,Consumer,0%,576.83,277.35,17,47.29
+Office Supplies,Labels,Central,Consumer,11-20%,166.38,56.85,16,34.45
+Office Supplies,Labels,Central,Corporate,0%,763.18,371.93,6,47.33
+Office Supplies,Labels,Central,Corporate,11-20%,331.93,115.24,17,34.34
+Office Supplies,Labels,Central,Home Office,0%,302.99,145.94,10,48.1
+Office Supplies,Labels,Central,Home Office,11-20%,310.17,105.77,10,34.5
+Office Supplies,Labels,East,Consumer,0%,1311.36,618.8,45,47.42
+Office Supplies,Labels,East,Consumer,11-20%,341.44,114.73,18,33.89
+Office Supplies,Labels,East,Corporate,0%,328.45,157.54,15,47.47
+Office Supplies,Labels,East,Corporate,11-20%,180.14,61.09,8,34.22
+Office Supplies,Labels,East,Home Office,0%,202.98,96.0,11,47.36
+Office Supplies,Labels,East,Home Office,11-20%,238.57,81.13,10,34.25
+Office Supplies,Labels,South,Consumer,0%,1363.11,663.51,15,47.53
+Office Supplies,Labels,South,Consumer,11-20%,505.11,177.4,15,34.5
+Office Supplies,Labels,South,Corporate,0%,199.77,94.69,11,47.27
+Office Supplies,Labels,South,Corporate,11-20%,165.46,55.75,12,34.17
+Office Supplies,Labels,South,Home Office,0%,59.7,28.67,4,47.75
+Office Supplies,Labels,South,Home Office,11-20%,60.03,20.76,8,34.84
+Office Supplies,Labels,West,Consumer,0%,2388.89,1148.83,59,47.54
+Office Supplies,Labels,West,Consumer,11-20%,56.14,18.52,4,33.44
+Office Supplies,Labels,West,Corporate,0%,1328.31,619.49,28,47.39
+Office Supplies,Labels,West,Corporate,11-20%,804.42,285.1,5,33.5
+Office Supplies,Labels,West,Home Office,0%,413.99,199.36,18,48.0
+Office Supplies,Labels,West,Home Office,11-20%,86.98,31.82,2,35.0
+Office Supplies,Paper,Central,Consumer,0%,2403.42,1140.44,56,47.29
+Office Supplies,Paper,Central,Consumer,11-20%,5160.6,1774.2,99,34.47
+Office Supplies,Paper,Central,Corporate,0%,2647.09,1262.27,35,47.4
+Office Supplies,Paper,Central,Corporate,11-20%,3304.91,1136.96,77,34.53
+Office Supplies,Paper,Central,Home Office,0%,2002.12,962.54,23,47.65
+Office Supplies,Paper,Central,Home Office,11-20%,1973.76,695.49,31,34.11
+Office Supplies,Paper,East,Consumer,0%,7087.06,3374.87,135,47.35
+Office Supplies,Paper,East,Consumer,11-20%,1574.21,542.46,52,34.38
+Office Supplies,Paper,East,Corporate,0%,4620.86,2208.35,70,47.64
+Office Supplies,Paper,East,Corporate,11-20%,1354.26,460.61,32,33.59
+Office Supplies,Paper,East,Home Office,0%,3940.09,1875.08,51,47.57
+Office Supplies,Paper,East,Home Office,11-20%,1596.13,554.0,38,34.44
+Office Supplies,Paper,South,Consumer,0%,3395.6,1623.62,52,47.4
+Office Supplies,Paper,South,Consumer,11-20%,4207.67,1461.72,67,34.55
+Office Supplies,Paper,South,Corporate,0%,2031.05,969.07,35,47.66
+Office Supplies,Paper,South,Corporate,11-20%,1314.27,440.99,30,34.21
+Office Supplies,Paper,South,Home Office,0%,2644.19,1258.67,21,47.76
+Office Supplies,Paper,South,Home Office,11-20%,558.2,192.99,16,34.22
+Office Supplies,Paper,West,Consumer,0%,10295.08,4881.57,195,47.36
+Office Supplies,Paper,West,Consumer,11-20%,2200.73,735.77,37,33.99
+Office Supplies,Paper,West,Corporate,0%,6884.65,3277.38,106,47.42
+Office Supplies,Paper,West,Corporate,11-20%,1726.04,605.91,23,34.78
+Office Supplies,Paper,West,Home Office,0%,5206.66,2495.6,78,47.71
+Office Supplies,Paper,West,Home Office,11-20%,350.56,123.01,11,35.0
+Office Supplies,Storage,Central,Consumer,0%,10133.21,1176.09,44,15.36
+Office Supplies,Storage,Central,Consumer,11-20%,14538.6,-762.78,75,-5.72
+Office Supplies,Storage,Central,Corporate,0%,6075.42,1069.54,18,19.56
+Office Supplies,Storage,Central,Corporate,11-20%,6581.18,14.97,36,0.0
+Office Supplies,Storage,Central,Home Office,0%,4917.57,745.38,18,22.06
+Office Supplies,Storage,Central,Home Office,11-20%,3684.13,-273.36,19,-6.25
+Office Supplies,Storage,East,Consumer,0%,16278.13,2496.51,70,16.8
+Office Supplies,Storage,East,Consumer,11-20%,8716.33,-522.59,44,-5.77
+Office Supplies,Storage,East,Corporate,0%,23537.49,4877.65,59,20.41
+Office Supplies,Storage,East,Corporate,11-20%,7430.88,-1041.19,31,-9.64
+Office Supplies,Storage,East,Home Office,0%,12747.9,2725.86,27,19.44
+Office Supplies,Storage,East,Home Office,11-20%,2901.86,-146.87,11,-1.02
+Office Supplies,Storage,South,Consumer,0%,10337.73,1600.21,37,17.03
+Office Supplies,Storage,South,Consumer,11-20%,6544.02,-711.54,29,-5.13
+Office Supplies,Storage,South,Corporate,0%,6724.93,609.97,21,12.95
+Office Supplies,Storage,South,Corporate,11-20%,4637.33,108.6,19,-1.58
+Office Supplies,Storage,South,Home Office,0%,4537.2,687.01,11,11.45
+Office Supplies,Storage,South,Home Office,11-20%,2986.86,-19.95,11,-4.43
+Office Supplies,Storage,West,Consumer,0%,29810.1,4323.39,126,16.9
+Office Supplies,Storage,West,Consumer,11-20%,4134.29,-495.1,25,-5.45
+Office Supplies,Storage,West,Corporate,0%,21962.83,3718.57,65,16.34
+Office Supplies,Storage,West,Corporate,11-20%,2840.94,-227.08,11,-1.14
+Office Supplies,Storage,West,Home Office,0%,10791.25,1498.0,34,15.85
+Office Supplies,Storage,West,Home Office,11-20%,993.45,-172.46,5,-12.5
+Office Supplies,Supplies,Central,Consumer,0%,84.0,22.67,4,22.25
+Office Supplies,Supplies,Central,Consumer,11-20%,4475.91,-804.77,16,0.0
+Office Supplies,Supplies,Central,Corporate,0%,4238.6,105.21,3,20.0
+Office Supplies,Supplies,Central,Corporate,11-20%,144.33,-3.36,8,-5.62
+Office Supplies,Supplies,Central,Home Office,0%,449.86,34.08,3,19.67
+Office Supplies,Supplies,Central,Home Office,11-20%,74.67,-15.73,2,-20.0
+Office Supplies,Supplies,East,Consumer,0%,1981.61,244.96,21,22.29
+Office Supplies,Supplies,East,Consumer,11-20%,6586.22,-1416.59,14,-3.66
+Office Supplies,Supplies,East,Corporate,0%,1260.25,110.09,11,21.09
+Office Supplies,Supplies,East,Corporate,11-20%,589.01,-122.99,3,-10.42
+Office Supplies,Supplies,East,Home Office,0%,329.24,32.29,5,23.4
+Office Supplies,Supplies,East,Home Office,11-20%,13.79,-2.89,2,-20.62
+Office Supplies,Supplies,South,Consumer,0%,1943.85,56.25,5,12.8
+Office Supplies,Supplies,South,Consumer,11-20%,179.7,13.61,8,-1.41
+Office Supplies,Supplies,South,Corporate,0%,4767.73,122.03,6,15.17
+Office Supplies,Supplies,South,Corporate,11-20%,1254.42,-233.67,5,-7.75
+Office Supplies,Supplies,South,Home Office,0%,139.62,41.19,3,29.67
+Office Supplies,Supplies,South,Home Office,11-20%,33.6,2.46,2,-3.12
+Office Supplies,Supplies,West,Consumer,0%,8991.7,513.35,25,19.72
+Office Supplies,Supplies,West,Consumer,11-20%,1498.5,-287.04,7,0.89
+Office Supplies,Supplies,West,Corporate,0%,7114.2,364.83,22,19.18
+Office Supplies,Supplies,West,Corporate,11-20%,66.74,-3.22,3,-10.83
+Office Supplies,Supplies,West,Home Office,0%,258.55,71.45,9,25.67
+Office Supplies,Supplies,West,Home Office,11-20%,197.42,-33.33,3,1.67
+Technology,Accessories,Central,Consumer,0%,9272.76,2647.3,35,30.14
+Technology,Accessories,Central,Consumer,11-20%,9789.54,1096.09,66,9.73
+Technology,Accessories,Central,Corporate,0%,3455.43,1081.59,23,31.35
+Technology,Accessories,Central,Corporate,11-20%,2739.81,381.35,28,12.9
+Technology,Accessories,Central,Home Office,0%,4363.63,1435.03,11,30.27
+Technology,Accessories,Central,Home Office,11-20%,4334.9,610.28,20,12.62
+Technology,Accessories,East,Consumer,0%,15055.48,4089.37,57,27.89
+Technology,Accessories,East,Consumer,11-20%,7805.58,1150.7,50,10.7
+Technology,Accessories,East,Corporate,0%,5639.19,1942.1,32,30.47
+Technology,Accessories,East,Corporate,11-20%,6108.81,991.5,24,12.86
+Technology,Accessories,East,Home Office,0%,8816.55,2812.56,29,31.48
+Technology,Accessories,East,Home Office,11-20%,1607.77,209.64,14,10.45
+Technology,Accessories,South,Consumer,0%,6807.86,1983.38,37,27.95
+Technology,Accessories,South,Consumer,11-20%,4843.7,804.92,33,12.12
+Technology,Accessories,South,Corporate,0%,8907.92,2831.48,24,29.42
+Technology,Accessories,South,Corporate,11-20%,1267.54,254.0,10,16.75
+Technology,Accessories,South,Home Office,0%,1781.83,583.32,12,27.42
+Technology,Accessories,South,Home Office,11-20%,3667.9,547.44,12,17.81
+Technology,Accessories,West,Consumer,0%,28740.17,8485.16,104,28.22
+Technology,Accessories,West,Consumer,11-20%,4790.14,478.99,26,6.01
+Technology,Accessories,West,Corporate,0%,18521.44,5137.02,73,27.86
+Technology,Accessories,West,Corporate,11-20%,1550.43,88.46,13,3.46
+Technology,Accessories,West,Home Office,0%,7008.05,2260.95,34,29.12
+Technology,Accessories,West,Home Office,11-20%,503.88,34.02,8,8.44
+Technology,Copiers,Central,Consumer,0%,599.98,209.99,1,35.0
+Technology,Copiers,Central,Consumer,11-20%,3919.9,1272.97,3,32.92
+Technology,Copiers,Central,Corporate,0%,22999.87,10936.94,3,44.67
+Technology,Copiers,Central,Corporate,11-20%,6679.87,1852.97,5,29.0
+Technology,Copiers,Central,Home Office,0%,2099.96,999.98,3,48.33
+Technology,Copiers,Central,Home Office,11-20%,959.98,335.99,1,35.0
+Technology,Copiers,East,Consumer,0%,10499.97,5039.99,1,48.0
+Technology,Copiers,East,Consumer,11-20%,4719.9,1579.97,4,29.38
+Technology,Copiers,East,Consumer,31-50%,15179.83,2037.98,7,13.57
+Technology,Copiers,East,Corporate,0%,1999.96,899.98,1,45.0
+Technology,Copiers,East,Corporate,11-20%,479.98,90.0,1,18.75
+Technology,Copiers,East,Corporate,31-50%,1739.97,145.0,2,8.33
+Technology,Copiers,East,Home Office,0%,6599.89,3059.95,2,43.5
+Technology,Copiers,East,Home Office,11-20%,11999.95,4169.98,2,33.12
+Technology,Copiers,South,Consumer,0%,2999.9,1381.95,2,46.0
+Technology,Copiers,South,Consumer,11-20%,1439.97,401.99,2,25.62
+Technology,Copiers,South,Corporate,0%,3899.92,1754.97,2,41.5
+Technology,Copiers,South,Corporate,11-20%,959.97,120.0,1,12.5
+Technology,Copiers,West,Consumer,0%,17099.9,7961.96,4,40.5
+Technology,Copiers,West,Consumer,11-20%,13359.71,4196.91,11,29.09
+Technology,Copiers,West,Corporate,0%,3149.93,1480.47,1,47.0
+Technology,Copiers,West,Corporate,11-20%,4919.91,1709.97,4,35.31
+Technology,Copiers,West,Home Office,0%,4499.9,1829.96,2,38.0
+Technology,Copiers,West,Home Office,11-20%,6719.89,2147.97,3,28.33
+Technology,Machines,Central,Consumer,0%,83.9,22.65,1,27.0
+Technology,Machines,Central,Consumer,21-30%,1362.9,-19.47,1,-1.43
+Technology,Machines,Central,Consumer,31-50%,10552.96,-1670.21,6,-9.44
+Technology,Machines,Central,Corporate,1-10%,3059.98,680.0,1,22.22
+Technology,Machines,Central,Corporate,31-50%,8656.75,-1041.5,6,-7.78
+Technology,Machines,Central,Home Office,1-10%,350.97,152.09,1,43.33
+Technology,Machines,Central,Home Office,21-30%,2393.4,345.51,4,14.64
+Technology,Machines,Central,Home Office,31-50%,336.51,44.87,1,13.33
+Technology,Machines,East,Consumer,0%,23070.44,8947.85,10,41.9
+Technology,Machines,East,Consumer,51%+,7597.99,-10243.94,9,-99.26
+Technology,Machines,East,Corporate,0%,20378.07,6370.86,6,34.83
+Technology,Machines,East,Corporate,51%+,3513.97,-3746.26,6,-111.66
+Technology,Machines,East,Home Office,0%,11545.7,5600.13,6,46.83
+Technology,Machines,South,Consumer,0%,12915.89,4737.14,5,43.8
+Technology,Machines,South,Consumer,31-50%,5422.66,-1826.58,6,-23.0
+Technology,Machines,South,Corporate,0%,3040.0,1459.2,1,48.0
+Technology,Machines,South,Corporate,31-50%,8961.15,-3979.32,3,-31.33
+Technology,Machines,South,Home Office,31-50%,23551.25,-1829.33,3,-4.0
+Technology,Machines,West,Consumer,11-20%,18326.17,2467.55,17,19.26
+Technology,Machines,West,Consumer,51%+,209.92,-273.93,2,-106.66
+Technology,Machines,West,Corporate,11-20%,12240.87,1456.99,9,18.47
+Technology,Machines,West,Corporate,51%+,425.96,-496.95,3,-95.56
+Technology,Machines,West,Home Office,11-20%,7387.53,1045.67,5,19.25
+Technology,Machines,West,Home Office,51%+,3853.68,-4818.25,3,-115.55
+Technology,Phones,Central,Consumer,0%,13550.13,3802.56,40,26.88
+Technology,Phones,Central,Consumer,11-20%,23558.66,2613.46,65,10.38
+Technology,Phones,Central,Corporate,0%,3742.7,972.83,17,23.0
+Technology,Phones,Central,Corporate,11-20%,13438.1,1418.45,36,12.5
+Technology,Phones,Central,Home Office,0%,9749.1,2642.49,21,25.43
+Technology,Phones,Central,Home Office,11-20%,8364.6,873.24,21,10.12
+Technology,Phones,East,Consumer,0%,34965.7,10028.49,85,27.73
+Technology,Phones,East,Consumer,31-50%,16546.34,-2700.24,55,-16.64
+Technology,Phones,East,Corporate,0%,19017.39,5352.16,54,27.87
+Technology,Phones,East,Corporate,31-50%,10848.23,-2222.54,33,-20.66
+Technology,Phones,East,Home Office,0%,12294.54,3319.82,24,26.08
+Technology,Phones,East,Home Office,31-50%,6942.79,-1463.01,21,-21.19
+Technology,Phones,South,Consumer,0%,16176.54,4421.85,35,26.0
+Technology,Phones,South,Consumer,11-20%,14669.66,1202.06,33,6.89
+Technology,Phones,South,Corporate,0%,9844.76,2692.26,19,29.89
+Technology,Phones,South,Corporate,11-20%,9429.47,987.95,25,10.65
+Technology,Phones,South,Home Office,0%,4538.85,1132.75,16,22.31
+Technology,Phones,South,Home Office,11-20%,3645.15,330.4,12,9.27
+Technology,Phones,West,Consumer,11-20%,50465.74,4468.93,138,8.22
+Technology,Phones,West,Corporate,11-20%,24832.77,2565.11,88,9.12
+Technology,Phones,West,Home Office,11-20%,23385.85,2076.7,51,8.6
